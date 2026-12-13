@@ -1,21 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">WearFit Pro Clone</string>
-    <string name="dashboard">Dashboard</string>
-    <string name="sports">Sports</string>
-    <string name="sleep">Sleep</string>
-    <string name="health">Health</string>
-    <string name="device">Device</string>
-    <string name="settings">Settings</string>
-    <string name="connect_watch">Connect Watch</string>
-    <string name="scan_devices">Scan for devices</string>
-    <string name="steps">Steps</string>
-    <string name="heart_rate">Heart Rate</string>
-    <string name="blood_oxygen">SpO2</string>
-    <string name="blood_pressure">Blood Pressure</string>
-    <string name="calories">Calories</string>
-    <string name="distance">Distance</string>
-    <string name="find_watch">Find Watch</string>
-    <string name="watch_faces">Watch Faces</string>
-    <string name="notifications">Notifications</string>
 </resources>
